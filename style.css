@@ -1,0 +1,27 @@
+students {
+    display: table;
+    width: 70%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    border-collapse: collapse;
+}
+
+student {
+    display: table-row;
+}
+
+id, name, course {
+    display: table-cell;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* First row (heading) */
+student:first-of-type id,
+student:first-of-type name,
+student:first-of-type course {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
